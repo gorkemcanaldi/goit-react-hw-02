@@ -7,7 +7,7 @@ export default function Feedback({ good, neutral, bad, total, positive }) {
       <p>Neutral: {neutral}</p>
       <p>Bad: {bad}</p>
       <p>Total: {total}</p>
-      <p>Positive: {positive}</p>
+      <p>Positive: {positive}%</p>
     </div>
   );
 }

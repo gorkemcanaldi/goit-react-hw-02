@@ -1,0 +1,13 @@
+.feedback {
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.feedback p {
+  margin: 6px 0;
+  font-size: 15px;
+}

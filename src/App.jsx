@@ -9,7 +9,6 @@ export default function App() {
     const saved = localStorage.getItem("feedback");
     return saved ? JSON.parse(saved) : { good: 0, neutral: 0, bad: 0 };
   });
-}
 
 useEffect(() => {
   localStorage.setItem("feedback", JSON.stringify(feedback));
@@ -52,3 +51,4 @@ return (
     )}
   </div>
 );
+}
